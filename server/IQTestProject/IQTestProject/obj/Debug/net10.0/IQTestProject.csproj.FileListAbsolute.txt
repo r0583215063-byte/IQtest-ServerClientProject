@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.AssemblyInfo.cs
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\User\Desktop\IQTestProject\IQTestProject\obj\Debug\net10.0\IQTestProject.MvcApplicationPartsAssemblyInfo.cache

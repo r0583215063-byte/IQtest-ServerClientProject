@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.AssemblyInfo.cs
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\DataContext.deps.json
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\DataContext.dll
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\DataContext.pdb
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\Repository.dll
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\Repository.pdb
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataCont.586C3566.Up2Date
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.dll
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\refint\DataContext.dll
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\DataContext.pdb
+C:\Users\User\Desktop\IQTestProject\DataContext\obj\Debug\net8.0\ref\DataContext.dll
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\Service.dll
+C:\Users\User\Desktop\IQTestProject\DataContext\bin\Debug\net8.0\Service.pdb

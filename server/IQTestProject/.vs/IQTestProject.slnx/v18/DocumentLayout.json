@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\IQTestProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\entities\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|c:\\users\\user\\desktop\\iqtestproject\\datacontext\\migrations\\20260105151548_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|solutionrelative:datacontext\\migrations\\20260105151548_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|c:\\users\\user\\desktop\\iqtestproject\\datacontext\\iqtestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|solutionrelative:datacontext\\iqtestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|c:\\users\\user\\desktop\\iqtestproject\\iqtestproject\\iqtestproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|solutionrelative:iqtestproject\\iqtestproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|c:\\users\\user\\desktop\\iqtestproject\\iqtestproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|solutionrelative:iqtestproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|c:\\users\\user\\desktop\\iqtestproject\\datacontext\\datacontext.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|solutionrelative:datacontext\\datacontext.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|c:\\users\\user\\desktop\\iqtestproject\\iqtestproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|solutionrelative:iqtestproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|c:\\users\\user\\desktop\\iqtestproject\\iqtestproject\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|solutionrelative:iqtestproject\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|c:\\users\\user\\desktop\\iqtestproject\\service\\logical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|solutionrelative:service\\logical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\entities\\questiontemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\questiontemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|c:\\users\\user\\desktop\\iqtestproject\\service\\verbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|solutionrelative:service\\verbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|c:\\users\\user\\desktop\\iqtestproject\\service\\memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|solutionrelative:service\\memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|c:\\users\\user\\desktop\\iqtestproject\\service\\math.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|solutionrelative:service\\math.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|c:\\users\\user\\desktop\\iqtestproject\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|solutionrelative:service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\entities\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|c:\\users\\user\\desktop\\iqtestproject\\service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFFDCD7-B83D-4B6B-8902-F972C6B8095C}|Service\\Service.csproj|solutionrelative:service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\interfaces\\icontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\interfaces\\icontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|c:\\users\\user\\desktop\\iqtestproject\\datacontext\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDF4302-5F08-498D-8C4D-E53D4A1742D2}|DataContext\\DataContext.csproj|solutionrelative:datacontext\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|c:\\users\\user\\desktop\\iqtestproject\\iqtestproject\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E106C0-7947-C92C-2E5B-9D5CC76C3B8A}|IQTestProject\\IQTestProject.csproj|solutionrelative:iqtestproject\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\iqtestproject\\repository\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4399AF24-587B-4FD1-81CF-0BA37C57BADE}|Repository\\Repository.csproj|solutionrelative:repository\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IQTestContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\IQTestContext.cs",
+              "RelativeDocumentMoniker": "DataContext\\IQTestContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\IQTestContext.cs",
+              "RelativeToolTip": "DataContext\\IQTestContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA/wCYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:12:20.178Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260105151548_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\Migrations\\20260105151548_InitialCreate.cs",
+              "RelativeDocumentMoniker": "DataContext\\Migrations\\20260105151548_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\Migrations\\20260105151548_InitialCreate.cs",
+              "RelativeToolTip": "DataContext\\Migrations\\20260105151548_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T15:15:49.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IQTestProject",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\IQTestProject.csproj",
+              "RelativeDocumentMoniker": "IQTestProject\\IQTestProject.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\IQTestProject.csproj",
+              "RelativeToolTip": "IQTestProject\\IQTestProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T15:04:48.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\appsettings.json",
+              "RelativeDocumentMoniker": "IQTestProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\appsettings.json",
+              "RelativeToolTip": "IQTestProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-04T09:09:11.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\Program.cs",
+              "RelativeDocumentMoniker": "IQTestProject\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\Program.cs",
+              "RelativeToolTip": "IQTestProject\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:03:15.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Logical.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Logical.cs",
+              "RelativeDocumentMoniker": "Service\\Logical.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Logical.cs",
+              "RelativeToolTip": "Service\\Logical.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:59:53.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\Test.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Test.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\Test.cs",
+              "RelativeToolTip": "Repository\\Entities\\Test.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwBoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:01:24.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repository.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "Repository\\Repository.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Repository.csproj",
+              "RelativeToolTip": "Repository\\Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-31T13:55:35.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "IQTestProject\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\appsettings.Development.json",
+              "RelativeToolTip": "IQTestProject\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T14:53:15.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataContext.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\DataContext.csproj",
+              "RelativeDocumentMoniker": "DataContext\\DataContext.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\DataContext.csproj",
+              "RelativeToolTip": "DataContext\\DataContext.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-31T13:56:03.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Math.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Math.cs",
+              "RelativeDocumentMoniker": "Service\\Math.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Math.cs",
+              "RelativeToolTip": "Service\\Math.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:59:05.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuestionTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\QuestionTemplate.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\QuestionTemplate.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\QuestionTemplate.cs",
+              "RelativeToolTip": "Repository\\Entities\\QuestionTemplate.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:34:23.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Memory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Memory.cs",
+              "RelativeDocumentMoniker": "Service\\Memory.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Memory.cs",
+              "RelativeToolTip": "Service\\Memory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:00:38.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Verbal.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Verbal.cs",
+              "RelativeDocumentMoniker": "Service\\Verbal.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Verbal.cs",
+              "RelativeToolTip": "Service\\Verbal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:01:04.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Service.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Service.csproj",
+              "RelativeDocumentMoniker": "Service\\Service.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Service.csproj",
+              "RelativeToolTip": "Service\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-31T13:56:50.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Class1.cs",
+              "RelativeDocumentMoniker": "Service\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Service\\Class1.cs",
+              "RelativeToolTip": "Service\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:55:30.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\Answer.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Answer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\Answer.cs",
+              "RelativeToolTip": "Repository\\Entities\\Answer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:04:15.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Interfaces\\IContext.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\IContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Interfaces\\IContext.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\IContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:52:54.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Entities\\User.cs",
+              "RelativeToolTip": "Repository\\Entities\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:37:52.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\Class1.cs",
+              "RelativeDocumentMoniker": "DataContext\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\DataContext\\Class1.cs",
+              "RelativeToolTip": "DataContext\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:10:53.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "IQTestProject\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\IQTestProject\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "IQTestProject\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:09:40.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Class1.cs",
+              "RelativeDocumentMoniker": "Repository\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\IQTestProject\\Repository\\Class1.cs",
+              "RelativeToolTip": "Repository\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:44:38.659Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

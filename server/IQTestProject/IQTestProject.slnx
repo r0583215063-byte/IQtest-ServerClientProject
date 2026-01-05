@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DataContext/DataContext.csproj" Id="ebdf4302-5f08-498d-8c4d-e53d4a1742d2" />
+  <Project Path="IQTestProject/IQTestProject.csproj" />
+  <Project Path="Repository/Repository.csproj" Id="4399af24-587b-4fd1-81cf-0ba37c57bade" />
+  <Project Path="Service/Service.csproj" Id="5bffdcd7-b83d-4b6b-8902-f972c6b8095c" />
+</Solution>
